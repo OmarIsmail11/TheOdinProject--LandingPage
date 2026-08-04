@@ -8,4 +8,4 @@ This repository contains an educational landing page built as part of **The Odin
 
 ---
 
-**Live Demo:** https://omarreda04.github.io/TheOdinProject-LandingPage/
+**Live Demo:** [Demo URL](https://omarreda04.github.io/TheOdinProject-LandingPage/)
